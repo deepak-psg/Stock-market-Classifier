@@ -70,45 +70,6 @@ Stock-market-Classifier/
 - **Python 3.9+** installed on your system.
 - `git` version control system.
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/deepak-psg/Stock-market-Classifier.git
-cd Stock-market-Classifier
-```
-
-### 2. Create and Activate Virtual Environment
-
-**On Windows (PowerShell):**
-```powershell
-python -m venv venv
-.\venv\Scripts\Activate.ps1
-```
-
-**On macOS/Linux:**
-```bash
-python3 -m venv venv
-source venv/bin/activate
-```
-
-### 3. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure Environment Variables
-Copy `.env.example` to `.env`:
-```bash
-cp .env.example .env
-```
-*(Optional)* Customize `SECRET_KEY` and `DATABASE_URL` inside `.env`.
-
-### 5. Run the Application
-```bash
-python app.py
-```
-Open your browser and navigate to: **`http://127.0.0.1:5000`**
-
----
 
 ## 🔬 Machine Learning Pipeline
 
@@ -120,14 +81,4 @@ Open your browser and navigate to: **`http://127.0.0.1:5000`**
    - Evaluates performance via **Accuracy**, **AUC-ROC**, and **F1-Score**.
    - Outputs class probability $P(\text{Up})$ for directional bias prediction.
 
----
 
-## 🤝 Contributing
-
-Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/deepak-psg/Stock-market-Classifier/issues).
-
----
-
-## 📜 License
-
-This project is open source and available under the [MIT License](LICENSE).
